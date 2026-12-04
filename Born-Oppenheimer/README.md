@@ -10,7 +10,7 @@ We consider a molecule composed of $N$ nuclei labeled by index $\alpha=(1..N)$ a
 2. The Adiabatic Theorem and instantaneous electronic eigenstates
 4. The Born-Oppenheimer approximation: decoupling nuclear and electronic motions
 5. Projection of the molecular state onto the orthogonal basis of electronic energy eigenstates
-6. The $\text{H}_2^+$ molecular ion, and the physical nature of the chemical bounds
+6. The $\text{H}_2^+$ molecular ion, and the physical nature of chemical bounds
 7. Energy crossings and limitations of the Born-Oppenheimer approximation
 
 ---
