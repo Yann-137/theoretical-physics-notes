@@ -1,7 +1,7 @@
 A collection of technical and self-contained graduate-level pedagogical manuscripts on various topics in physics.
 
 ## Theoretical physics
-1. **[An Introduction to the Born-Oppenheimer Approximation](./Born-Oppenheimer/)**
+1. **[Introduction to the Born-Oppenheimer Approximation](./Born-Oppenheimer/)**
    - *Topics:* Adiabatic theorem, Berry connection, nuclear covariant derivatives, Born-Huang effective potentials, energy level crossing, and diabatic transformations.
    - [Read PDF](./Born-Oppenheimer/Born-Oppenheimer.pdf)
 
