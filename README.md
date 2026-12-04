@@ -1,8 +1,6 @@
-# Theoretical Physics Notes
+A collection of technical and self-contained graduate-level pedagogical manuscripts on various topics in physics.
 
-A collection of rigorous, technical, and self-contained pedagogical manuscripts on various topics in theoretical physics.
-
-## Published Papers / Notes
+## Theoretical physics
 1. **[An Introduction to the Born-Oppenheimer Approximation](./Born-Oppenheimer/)**
    - *Topics:* Adiabatic theorem, Berry connection, nuclear covariant derivatives, Born-Huang effective potentials, energy level crossing, and diabatic transformations.
    - [Read PDF](./Born-Oppenheimer/Born-Oppenheimer.pdf)
