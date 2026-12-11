@@ -8,7 +8,7 @@ This paper provides a rigorous technical description of nuclear reactor physics,
 ## Contents Covered
 1. Nuclear fundamentals: binding energy, mass defect, radioactive decay, and microscopic neutron cross-sections
 2. The fission chain reaction and the five-factor formula for thermal reactors
-3. Point-kinetics equations, delayed neutrons, inhour equation
+3. Reactor kinetic equations, delayed neutrons, inhour equation
 4. Reactivity feedback mechanisms (fuel temperature and void coefficients) and core stability
 5. Xenon-135 poisoning, analytical derivation of peak shutdown times, and safety analysis of the RBMK (Chernobyl) accident
 
